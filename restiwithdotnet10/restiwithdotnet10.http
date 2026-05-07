@@ -1,0 +1,6 @@
+@restiwithdotnet10_HostAddress = http://localhost:5220
+
+GET {{restiwithdotnet10_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
